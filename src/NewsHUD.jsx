@@ -756,7 +756,7 @@ var isFastAPI = forecastSource === "fastapi";
        className="rounded-md border border-emerald-400/40 bg-emerald-400/10 px-3 py-1 text-xs hover:bg-emerald-400/20"
        title="FastAPI(8000) を直接叩いて予測 → グラフにも反映"
      >
-       FastAPI直呼び
+       ARIMA, Poisson回帰,ベイズ推定,ネットワーク・グラフ解析
      </button>
    </div>
 
