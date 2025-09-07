@@ -69,3 +69,4 @@ d²V/dt² (加速度): 勢いの変化率（ニュースの急増や急減の兆
 "# -jarvis-hud-AI-render" 
 "# -jarvis-hud-AI-render" 
 "# -jarvis-hud-AI-render" 
+"# -jarvis-hud-AI-render" 
